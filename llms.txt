@@ -1,0 +1,25 @@
+# Marcos Medina
+
+> Marcos Medina is a telecommunication engineer (MSc, UPV/EHU) based in Bilbao, Spain, who works in development with AI and automation at Ausarta. He builds complete AI products end to end — conversational voice agents on real phone lines, a network operations platform, automations and systems integration — developing them by orchestrating AI agents, deploying them to the cloud (AWS) and running them in production.
+
+Marcos Medina es ingeniero de telecomunicación (Máster, UPV/EHU) en Bilbao y trabaja en desarrollo con IA y automatización en Ausarta: agentes de voz con IA en telefonía real, una plataforma de operaciones de red, automatización e integración de sistemas.
+
+## Profile
+
+- [Home (English)](https://marcosmedina.online/): who he is, selected work, how he works, background and contact
+- [Inicio (español)](https://marcosmedina.online/es/): la misma información en español
+- [CV (English, PDF)](https://marcosmedina.online/cv/Marcos-Medina-CV-EN.pdf)
+- [CV (español, PDF)](https://marcosmedina.online/cv/Marcos-Medina-CV-ES.pdf)
+
+## Selected work
+
+- [AI Voice Agents](https://marcosmedina.online/work/ai-voice-agents/): virtual receptionists that answer companies' real phone lines, with his own orchestration layer; in production
+- [Network Operations Platform](https://marcosmedina.online/work/network-operations/): the platform his company's technical team uses to monitor every customer and resolve network and voice incidents
+- [MarcosHealth](https://marcosmedina.online/work/marcoshealth/): a personal analytics lab for wearable health data, with AI-written descriptive summaries
+- [3D localization of partial discharges](https://marcosmedina.online/work/partial-discharge-localization/): his master's thesis, locating electrical faults inside high-voltage equipment with convolutional neural networks
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/medinamarcos/)
+- [GitHub](https://github.com/marcosmedina)
+- Email: marcosmedina00@hotmail.com
